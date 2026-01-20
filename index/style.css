@@ -1,0 +1,324 @@
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+body{
+    color: #fff;
+    background-image: url('img/white-triangles-background_1053-471.avif');
+    height: 100vh;
+    font-family: 'poppins';
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+}
+header{
+    height: 50px;
+    background-color: black;
+    position: fixed;
+    top: 0px;
+    width: 100%;
+    margin-inline: auto;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding-block: 1rem;
+    z-index: 999;
+}
+header .logo img{
+    margin-top: 5px;
+    width: 70px;
+}
+header .nav-list ul {
+    padding-left: 0;
+    display: flex;
+    justify-content: center;
+    gap: 2rem 1erm;
+}
+header .nav-list li{
+    list-style-type: none;
+}
+header .nav-list li a{
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: white;
+    padding: .5rem 1.5rem;
+    border-radius: 999px;
+    transition: all .2s ease-in-out;
+}
+.nav-list li:hover a{
+    color: #07f468ff;
+}
+.hamburger{
+    display: none;
+    cursor: pointer;
+}
+.bar{
+    display: block;
+    width: 25px;
+    height: 3px;
+    margin: 5px auto;
+    -webkit-transition: all 0.3s ease-in-out;
+    transition: all 0.3s ease-in-out;
+    background-color: #fff;
+}
+@media(max-width: 760px){
+    .hamburger{
+        display: block;
+    }
+    .hamburger.active .bar:nth-child(2){
+        opacity: 0;
+    }
+    .hamburger.active .bar:nth-child(1){
+        transform: translateY(8px) rotate(45deg);  
+    } 
+    .hamburger.active .bar:nth-child(3){
+        transform: translateY(-8px) rotate(-45deg);  
+    }
+    ul{
+        position: fixed;
+        left: -100%;
+        top: 25px;
+        gap: 0;
+        flex-direction: column;
+        background-color: #000;
+        width: 100%;
+        text-align: center;
+        transition: 0.3s;
+    } 
+    li{
+        margin: 16px 0;
+    }
+    ul.active{
+        left: 0;
+    }
+
+}
+.content {
+    margin-top: 50px;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+}
+.container {
+    position: relative;
+    width: 100%;
+    height: 736px;
+    background-image: url('img/dust-particle-glow-energy-flow-green-background-abstract-background-particles-3d-rendering_634443-265.avif');
+    background-size: cover;
+}
+  
+.overlay-image {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 300px;
+    height: 150px;
+    transform: translate(-50%, -50%);
+    margin-top: -230px;
+    background-image: url('img/ea-sports-fc-logo-white.png');
+    background-size: cover;
+}
+h1{
+    font-size: 40px;
+    font-weight: bolder;
+    text-align: center;
+    margin-top: 170px;
+}
+p{
+    text-align: center;
+}
+button, a {
+    display: inline-block;
+    padding: 0;
+    margin: 0;
+    border: none;
+    text-decoration: none;
+    background: none;
+    font: inherit;
+    cursor: pointer;
+    outline: none;
+}
+.button-container {
+    text-align: center;
+    margin: 20px;
+}
+.responsive-button {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #07f468ff;
+    color: #000;
+    border-radius: 5px;
+    font-size: 18px;
+    text-align: center;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+.responsive-button:hover{
+    background-color: rgba(7, 244, 106, 0.477);
+}
+@media (max-width: 600px) {
+    .responsive-button {
+      padding: 10px 20px;
+      font-size: 16px;
+    }
+}
+.wolrd-game{
+    padding-top: 100px;
+}
+.h1{
+    font-size: 70px;
+    margin-top: 0px;
+    margin-bottom: 0;
+    color: #000;
+    letter-spacing: 8px;
+}
+h5{
+    color: #000;
+    margin-top: 0;
+    font-size: 20px;
+    font-weight: 500;
+    max-width: 1000px;
+    text-align: center;
+}
+.slideshow-container {
+    overflow: hidden;
+}
+.slideshow-container img{
+    width: 50%;
+}
+.slide {
+    display: none;
+    text-align: center;
+    padding: 20px;
+}
+.container-1 {
+    padding-top: 150px;
+    display: flex;
+    width: 100%;
+}
+.text {
+    flex: 1;
+    color: #000;
+    padding: 100px;
+}
+.text p {
+    padding-top: 20%;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0;
+}
+.text2 {
+    flex: 1;
+    color: #000;
+    padding: 100px;
+}
+.text2 .p2 {
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0;
+}
+.text-white{
+    flex: 1;
+    color: #fff;
+    padding: 100px;
+}
+.text-white .p-white{
+    padding-top: 30%;
+    text-align: center;
+    font-size: 25px;
+    font-weight: 600;
+    margin: 0;
+}
+.video {
+    width: 50%;
+}
+.video-2 {
+    margin-top: -155px;
+    margin-bottom: 0;
+    width: 50%;
+}
+.video-3 {
+    width: 50%;
+}
+.container-2 {
+    margin: 0;
+    padding: 0;
+    background-color: #171617ff;
+    display: flex;
+    width: 100%;
+}
+video {
+    max-width: 1200px;
+    width: 100%;
+    height: auto;
+}
+@media screen and (max-width: 1200px){
+    .video{
+        width: 100%;
+        position: absolute;
+    }
+    .video-2{
+        width: 100%;
+        position: absolute;
+    }
+    .video-3{
+        width: 100%;
+        position: absolute;
+    }
+}
+@media screen and (max-width: 1200px){
+    .text{
+        margin-top: 80%;
+    }
+    .text2{
+        margin-top: 80%;
+    }
+    .text-white{
+        margin-top: 80%;
+    }
+}
+@media screen and (max-width: 1200px){
+    .slideshow-container img{
+        width: 100%;    
+    }
+}
+footer{
+    padding-bottom: 70px;
+    background-color: #000;
+}
+.social-media{
+    width: 100%;
+}
+.social-media .ul-footer{
+    padding: 1.5rem 1rem;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+}
+.social-media .ul-footer .li-footer{
+    list-style-type: none;
+}
+.social-media .ul-footer .li-footer .a-footer{
+    text-decoration: none;
+    font-size: 1.05rem;
+    font-weight: 500;
+    color: white;
+    padding: .5rem 1.5rem;
+    border-radius: 999px;
+    transition: all .2s ease-in-out;
+}
+.social-media .ul-footer .li-footer .a-footer:hover{
+    color: #07f468ff;
+}
+@media screen and (max-width: 1200px) {
+    .social-media .ul-footer{
+       margin-left: 100%; 
+       flex-flow: nowrap;
+       position: relative;
+    }
+}
